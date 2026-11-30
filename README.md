@@ -1,8 +1,14 @@
-### GitHub Statistics
+### GitHub Portfolio
 
-![GitHub Stats](https://ghstats.dev/api/card?username=nur-ieren)
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/portfolio.dark.svg">
+  <img alt="GitHub Portfolio" src="./assets/portfolio.light.svg" width="100%">
+</picture>
 
-![Top Languages](https://ghstats.dev/api/langs?username=nur-ieren&layout=compact)
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/languages.dark.svg">
+  <img alt="Top Languages" src="./assets/languages.light.svg" width="100%">
+</picture>
 
 ### GitHub Activity
 
