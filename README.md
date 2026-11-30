@@ -10,10 +10,6 @@
   <img alt="Top Languages" src="./assets/languages.light.svg" width="100%">
 </picture>
 
-### GitHub Activity
-
-![GitHub Activity](./github-metrics.svg)
-
 ---
 
 Thanks for visiting my profile!
